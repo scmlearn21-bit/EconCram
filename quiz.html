@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hard Quiz: Units 3 &amp; 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="topbar"><a class="brand" href="index.html">MicroCram</a>
+<nav><a href="index.html">Home</a><a href="unit3.html">Unit 3</a><a href="unit4.html">Unit 4</a><a href="quiz.html" aria-current="page">Hard quiz</a></nav></header>
+
+<section class="band hero"><div class="wrap">
+<h1>The hard quiz</h1>
+<p>Three parts, like the AP exam: multiple choice, graphs you draw yourself, and free-response questions. Each part is graded when you submit it, and your total turns into a rough AP score at the bottom.</p>
+</div></section>
+
+<div class="sub"><div class="scroll"><a href="#mcq">Part A: Multiple choice</a><a href="#draw">Part B: Draw the graph</a><a href="#frq">Part C: Free response</a><a href="#results">Results</a></div></div>
+
+<section class="band" id="mcq"><div class="wrap">
+<span class="unit">Part A</span><h2>Multiple choice</h2>
+<p>16 questions. Pick one answer each, then submit to see what you got right and why.</p>
+<div id="mcqList"></div>
+<div class="row"><button class="btn" id="mcqSubmit" type="button">Submit Part A</button><button class="btn ghost" id="mcqReset" type="button">Reset</button><span class="score" id="mcqScore"></span></div>
+</div></section>
+
+<section class="band alt" id="draw"><div class="wrap">
+<span class="unit">Part B</span><h2>Draw the graph</h2>
+<p>Drag on the graph to draw a curve (one stroke; drawing again replaces it), or tap to place a point when asked. Then hit <b>Check</b>. The grader looks at where your curve goes and how it's shaped, the way an AP reader would, and tells you which points you earned.</p>
+<div class="legend"><span>Curves already on the graph are given.</span><span>Your drawing shows in emerald.</span><span>After checking, the correct answer appears dashed.</span></div>
+<div id="drawList"></div>
+</div></section>
+
+<section class="band" id="frq"><div class="wrap">
+<span class="unit">Part C</span><h2>Free response</h2>
+<p>Answer in your own words, like on the exam. Answers are scored against an AP-style rubric of key ideas and numbers. The checker looks for the right concepts, so it can be fooled by an answer like "it does <i>not</i> rise", which is why the model answer appears beside your score. Compare the two honestly.</p>
+<div id="frqList"></div>
+</div></section>
+
+<section class="band alt" id="results"><div class="wrap">
+<h2>Results</h2>
+<p id="resNote">Your score fills in as you submit each part.</p>
+<div class="board">
+<div><b id="rA">–</b><span>Part A: multiple choice</span></div>
+<div><b id="rB">–</b><span>Part B: graphs</span></div>
+<div><b id="rC">–</b><span>Part C: free response</span></div>
+<div class="big"><b id="rAP">–</b><span>Rough AP score (1–5)</span></div>
+</div>
+<p class="foot">The AP score is a rough guide based on the percent of points earned across the three parts (5 ≈ 75%+, 4 ≈ 60%+, 3 ≈ 45%+, 2 ≈ 30%+).</p>
+<div class="row"><button class="btn ghost" id="resetAll" type="button">Start the whole quiz over</button></div>
+</div></section>
+
+<footer>Questions written for MHS AP Micro Units 3 and 4. The graders are built into the page and run in your browser.</footer>
+<script src="graphs.js"></script>
+<script src="quiz.js"></script>
+</body></html>
