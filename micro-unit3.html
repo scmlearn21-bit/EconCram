@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Micro Unit 3: Production, Cost, Perfect Competition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body data-course="micro" data-unit="3" data-kind="unit">
+<header class="topbar" id="topbar"></header>
+
+<section class="band hero"><div class="wrap">
+<h1>Unit 3: Production, cost, and perfect competition</h1>
+<p>How firms turn inputs into output, what it costs them, how they pick the quantity that maximizes profit, and what happens when thousands of tiny firms compete.</p>
+</div></section>
+
+<div class="sub"><div class="scroll">
+<a href="#profit">Profit types</a><a href="#production">Production</a><a href="#costs">Short-run costs</a><a href="#longrun">Long-run costs</a><a href="#maxprofit">MR = MC &amp; shutdown</a><a href="#pc">Perfect competition</a><a href="#check">Quick check</a>
+</div></div>
+
+<section class="band" id="profit"><div class="wrap">
+<span class="unit">Unit 3</span><h2>Accounting profit vs. economic profit</h2>
+<div class="two"><div>
+<div class="formula"><span>Accounting profit = TR − explicit costs</span><span>Economic profit = TR − explicit − implicit costs</span></div>
+<p><b>Explicit costs</b> are money you actually pay (ingredients, rent). <b>Implicit costs</b> are opportunity costs: what you give up by not doing your next best option. Economists count both, so economic profit is always ≤ accounting profit.</p>
+<div class="rule"><b>Normal profit</b> means economic profit = 0. TR exactly covers all costs, including opportunity cost. You're still earning accounting profit, just the same as you could elsewhere. That's enough to keep you in the business.</div>
+<p><b>Circular flow:</b> households sell resources (land, labor, capital) to businesses in the <b>factor market</b> and get incomes; businesses sell goods and services to households in the <b>product market</b> and get revenue.</p>
+</div><div>
+<p style="margin-top:0"><b>SupPie &amp; Demand:</b> 100 pies × $10 = $1,000 TR; inputs 100 × $6 = $600. Accounting profit = <b>$400</b>.</p>
+<table class="stack"><thead><tr><th>Next-best option pays</th><th class="n">Implicit cost</th><th class="n">Economic profit</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>$20/hr × 2 hrs</td><td class="n">$40</td><td class="n">$360</td><td>Economic profit: stay</td></tr>
+<tr><td>$400 selling shirts</td><td class="n">$400</td><td class="n">$0</td><td>Normal profit: no reason to switch</td></tr>
+<tr><td>$450 selling shirts</td><td class="n">$450</td><td class="n neg">−$50</td><td>Economic loss: you should switch</td></tr>
+</tbody></table>
+</div></div></div></section>
+
+<section class="band alt" id="production"><div class="wrap">
+<span class="unit">Unit 3</span><h2>The production function: adding workers to a fixed kitchen</h2>
+<div class="two"><div>
+<p><b>Short run:</b> at least one input is fixed (like the building), but labor can change. <b>Long run:</b> every input is variable, and firms can enter or exit.</p>
+<div class="formula"><span>TP = total output</span><span>MP = ΔTP / ΔL</span><span>AP = TP / L</span></div>
+<table><thead><tr><th class="n">Bakers</th><th class="n">TP</th><th class="n">MP</th><th class="n">AP</th></tr></thead><tbody>
+<tr><td class="n">0</td><td class="n">0</td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td class="n">1</td><td class="n">4</td><td class="n">4</td><td class="n">4</td></tr>
+<tr><td class="n">2</td><td class="n">12</td><td class="n">8</td><td class="n">6</td></tr>
+<tr><td class="n">3</td><td class="n">24</td><td class="n">12</td><td class="n">8</td></tr>
+<tr><td class="n">4</td><td class="n">32</td><td class="n">8</td><td class="n">8</td></tr>
+<tr><td class="n">5</td><td class="n">35</td><td class="n">3</td><td class="n">7</td></tr>
+<tr><td class="n">6</td><td class="n">30</td><td class="n neg">−5</td><td class="n">5</td></tr></tbody></table>
+<div class="rule"><b>Law of diminishing marginal returns:</b> adding more of a variable input (labor) to a fixed input (capital) eventually makes MP fall. Early on MP rises from <b>specialization</b> (increasing returns). Once MP turns negative, workers get in each other's way and TP falls.</div>
+<p><b>Marginal drives average:</b> if the next worker is above average, AP rises; if below, AP falls. So <b>MP crosses AP at AP's maximum</b> (in the table, MP and AP are both 8 at the 4th baker).</p>
+</div><div>
+<figure><svg id="gTP"></svg><figcaption>TP rises fast, then slower, then falls.</figcaption></figure>
+<figure style="margin-top:14px"><svg id="gMP"></svg><figcaption>MP peaks first, crosses AP at AP's max, and hits 0 where TP peaks.</figcaption></figure>
+</div></div></div></section>
+
+<section class="band" id="costs"><div class="wrap">
+<span class="unit">Unit 3</span><h2>Short-run costs: MC is the mirror of MP</h2>
+<div class="two"><div>
+<div class="formula"><span>TC = TFC + TVC</span><span>ATC = AFC + AVC</span><span>ATC = TC/Q</span><span>AVC = TVC/Q</span><span>AFC = TFC/Q</span><span>MC = ΔTC/ΔQ = ΔTVC/ΔQ</span></div>
+<p><b>Fixed costs</b> (rent) don't change with output. <b>Variable costs</b> (labor, ingredients) do. Because ΔTFC = 0, <b>MC depends only on variable cost</b>.</p>
+<div class="rule"><b>MP and MC are mirror images.</b> When MP rises (specialization), each unit costs less, so MC falls. When MP falls (diminishing returns), MC rises. MC's lowest point lines up with MP's highest point.</div>
+<h3>The five classic "why" questions</h3>
+<details><summary>1. Why is MC shaped like a swoosh?</summary>It falls at first because of increasing marginal returns (specialization), then rises because of diminishing marginal returns.</details>
+<details><summary>2. Why is AVC U-shaped?</summary>While MC is below AVC it pulls AVC down; once MC is above AVC it pulls AVC up.</details>
+<details><summary>3. Why is ATC U-shaped?</summary>At first, falling AFC (fixed cost spread over more units) and falling AVC pull it down. Later, rising AVC from diminishing returns outweighs the shrinking AFC.</details>
+<details><summary>4. Why does MC cross AVC and ATC at their minimums?</summary>The marginal–average rule: below the average pulls it down, above pulls it up, so the crossing happens exactly at the bottom.</details>
+<details><summary>5. Why do ATC and AVC get closer together?</summary>The gap between them is AFC, and AFC = TFC/Q keeps shrinking as Q rises.</details>
+</div><div>
+<figure><svg id="gCost"></svg><figcaption>Draw MC through the bottoms of AVC and ATC. The vertical gap ATC − AVC = AFC.</figcaption></figure>
+<div class="rule" style="margin-top:16px"><b>Scenario: rent goes up from $12 to $22.</b> That's a fixed cost, so MC doesn't move and the profit-maximizing output <b>stays the same</b>. ATC shifts up and profit drops by $10. (A change in a <i>variable</i> cost, like wages or ingredients, would shift MC and change Q*.)</div>
+</div></div></div></section>
+
+<section class="band alt" id="longrun"><div class="wrap">
+<span class="unit">Unit 3</span><h2>Long-run costs and economies of scale</h2>
+<div class="two"><div>
+<p>In the long run every input can change, so the big decision is <b>scale</b>: how large to build.</p>
+<table class="stack"><thead><tr><th>Raise all inputs X%, output rises…</th><th>Returns to scale</th><th>Leads to</th></tr></thead><tbody>
+<tr><td>More than X%</td><td>Increasing</td><td>Economies of scale: LRATC falls</td></tr>
+<tr><td>Exactly X%</td><td>Constant</td><td>LRATC flat</td></tr>
+<tr><td>Less than X%</td><td>Decreasing</td><td>Diseconomies of scale: LRATC rises</td></tr></tbody></table>
+<p><b>Economies of scale come from:</b> specialization of labor and management, efficient equipment, spreading big start-up costs. <b>Diseconomies come from:</b> communication and coordination problems in huge firms.</p>
+<p><b>Example:</b> inputs up 50%, output doubles (200 → 400). ATC = 1.5·TC / 2·Q, so ATC falls.</p>
+<div class="rule"><b>Minimum efficient scale (MES)</b> is the smallest output where LRATC hits its lowest level. Long stretch of economies of scale → a few big firms dominate. Economies run out quickly → lots of small firms.</div>
+</div><figure><svg id="gLR"></svg><figcaption>Long-run ATC: falling, flat, then rising.</figcaption></figure></div></div></section>
+
+<section class="band" id="maxprofit"><div class="wrap">
+<span class="unit">Unit 3</span><h2>Profit maximization and the shutdown rule</h2>
+<div class="two"><div>
+<p><b>Two ways to find the best output:</b> with total data, pick the Q where <b>TR − TC is largest</b>. With marginal data, produce every unit where MR ≥ MC and stop where <b>MR = MC</b>.</p>
+<div class="formula"><span>Profit = TR − TC = (P − ATC) × Q</span></div>
+<table class="stack"><thead><tr><th>Price is…</th><th>Short-run result</th><th>What to do</th></tr></thead><tbody>
+<tr><td>P &gt; ATC</td><td>Economic profit</td><td>Produce at MR = MC</td></tr>
+<tr><td>AVC &lt; P &lt; ATC</td><td>Loss, but variable costs covered</td><td>Keep producing at MR = MC (loses less than fixed cost)</td></tr>
+<tr><td>P &lt; AVC (TR &lt; TVC)</td><td>Loss bigger than fixed cost</td><td><b>Shut down</b>: Q = 0, lose only TFC</td></tr></tbody></table>
+<div class="rule"><b>Shutdown ≠ exit.</b> Shutting down is short run: produce zero, still pay fixed costs. Exiting is long run: leave the industry entirely. Losses → firms exit; profits → firms enter; zero economic profit → long-run equilibrium.</div>
+</div><figure><svg id="gMR"></svg><figcaption>Left of Q*, each unit adds more revenue than cost. Right of Q*, each unit loses money.</figcaption></figure></div></div></section>
+
+<section class="band alt" id="pc"><div class="wrap">
+<span class="unit">Unit 3</span><h2>Perfect competition: the firm takes the market price</h2>
+<div class="two"><div>
+<p><b>Traits:</b> many small firms, identical product, free entry and exit in the long run, perfect information. Firms are <b>price takers</b>.</p>
+<div class="formula"><span>TR = P × Q</span><span>AR = TR/Q = P</span><span>MR = ΔTR/ΔQ = P</span></div>
+<div class="rule">The market sets P where market S meets market D. The firm's demand curve is <b>horizontal (perfectly elastic)</b> at that price, and <b>d = MR = AR = P</b>. Produce where <b>P = MC</b>.</div>
+<p><b>Always draw side-by-side:</b> market graph on the left (big Q), firm graph on the right (little q), with a dashed line carrying P across.</p>
+</div><figure><svg id="gPCm"></svg><figcaption>Market sets P₁; the firm takes it as its horizontal demand curve.</figcaption></figure></div>
+
+<h3>Short run: profit, loss, shutdown, supply</h3>
+<div class="three">
+<figure><svg id="gPCp"></svg><figcaption><span class="fs">Profit:</span> P above ATC at q₁. Rectangle = (P − ATC) × q.</figcaption></figure>
+<figure><svg id="gPCl"></svg><figcaption><span class="fs">Loss:</span> P below ATC but above AVC, so keep producing.</figcaption></figure>
+<figure><svg id="gPCs"></svg><figcaption><span class="fs">Supply curve:</span> the part of MC above min AVC. Below the shutdown point, q = 0.</figcaption></figure>
+</div>
+
+<h3>Long run: entry and exit push price to min ATC</h3>
+<div class="two">
+<div><figure><svg id="gLRpm"></svg></figure><figure style="margin-top:10px"><svg id="gLRpf"></svg><figcaption><span class="fs">Profit → entry:</span> new firms enter, market S shifts right, P falls to min ATC, profit disappears.</figcaption></figure></div>
+<div><figure><svg id="gLRlm"></svg></figure><figure style="margin-top:10px"><svg id="gLRlf"></svg><figcaption><span class="fs">Loss → exit:</span> firms leave, market S shifts left, P rises to min ATC, losses disappear.</figcaption></figure></div>
+</div>
+<div class="two" style="margin-top:24px"><div>
+<div class="rule"><b>Long-run equilibrium: P = MR = MC = min ATC.</b> Zero economic profit (normal profit).<br><b>Allocative efficiency:</b> P = MC; every unit people value at least its cost gets made.<br><b>Productive efficiency:</b> P = min ATC; goods made at the lowest possible cost.<br>Perfect competition gets <b>both</b> in the long run.</div>
+</div><figure><svg id="gLReq"></svg><figcaption>Long-run equilibrium firm: d touches the very bottom of ATC.</figcaption></figure></div>
+</div></section>
+
+<section class="band" id="check"><div class="wrap">
+<h2>Quick check</h2>
+<div class="two"><div>
+<details><summary>A PC firm has P = $10, ATC = $12, AVC = $8 at MR = MC. Produce or shut down?</summary>Produce. P &gt; AVC, so it covers variable costs and part of fixed costs. Shutting down would lose all fixed cost ($4/unit × q) instead of $2/unit × q.</details>
+<details><summary>Same firm but AVC = $11. Now?</summary>Shut down. P &lt; AVC, so every unit loses money even before fixed costs.</details>
+<details><summary>Per-unit tax vs. a lump-sum license fee: which changes Q*?</summary>A per-unit tax raises MC, so Q* falls. A lump-sum fee is a fixed cost, so Q* doesn't change (only profit falls).</details>
+</div><div>
+<details><summary>PC firms are earning economic profit. What happens in the long run?</summary>Firms enter, market supply shifts right, market price falls, each firm's d = MR shifts down until P = min ATC and economic profit = 0.</details>
+<details><summary>TFC = $100, Q = 20, ATC = $15. Find AVC.</summary>AFC = 100/20 = $5, so AVC = 15 − 5 = $10.</details>
+<details><summary>Inputs up 20%, output up 10%. What's happening?</summary>Decreasing returns to scale → diseconomies of scale → LRATC is rising.</details>
+</div></div>
+</div></section>
+
+<section class="band testcta" data-cta></section>
+
+<footer>Graphs use simple sample curves to show the shapes and key points; tables and examples come from the MHS Unit 3 slides.</footer>
+<script src="site.js"></script>
+<script src="graphs.js"></script>
+</body></html>
